@@ -1,0 +1,91 @@
+<div class="mb-4 flex justify-between">
+  <div class="inline-block">
+    <h3 class="text-foreground font-semibold">Datepicker</h3>
+  </div>
+</div>
+
+<div class="border-muted/20 bg-background flex min-w-full flex-col rounded-xl border p-2">
+  <div class="grid sm:grid-cols-1 md:grid-cols-2 gap-6 m-4">
+    <!-- Basic Datepicker -->
+    <div class="border border-gray-300 rounded-lg p-4 shadow-sm">
+      <h3 class="text-lg font-semibold mb-2">Basic</h3>
+      <div class="flex flex-col gap-2">
+        <label for="basic-date" class="text-sm text-gray-600">Choose a date</label>
+        <input
+          id="basic-date"
+          type="date"
+          class="w-full rounded-md border px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500"
+        />
+      </div>
+    </div>
+
+    <!-- Custom Selection -->
+    <div class="border border-gray-300 rounded-lg p-4 shadow-sm">
+      <h3 class="text-lg font-semibold mb-2">Custom Selection</h3>
+      <div class="flex flex-col gap-2">
+        <label for="custom-date" class="text-sm text-gray-600">Enter a date range</label>
+        <div class="flex gap-2">
+          <input
+            id="custom-date-start"
+            type="date"
+            class="w-full rounded-md border px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500"
+          />
+          <span class="text-gray-500">-</span>
+          <input
+            id="custom-date-end"
+            type="date"
+            class="w-full rounded-md border px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500"
+          />
+        </div>
+      </div>
+    </div>
+
+    <!-- Forms Integration -->
+    <div class="border border-gray-300 rounded-lg p-4 shadow-sm">
+      <h3 class="text-lg font-semibold mb-2">Forms Integration</h3>
+      <div class="flex flex-col gap-2">
+        <label for="forms-date" class="text-sm text-gray-600">Enter a date range</label>
+        <div class="flex gap-2">
+          <input
+            id="forms-date-start"
+            type="date"
+            class="w-full rounded-md border px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500"
+          />
+          <span class="text-gray-500">-</span>
+          <input
+            id="forms-date-end"
+            type="date"
+            class="w-full rounded-md border px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500"
+          />
+        </div>
+      </div>
+    </div>
+
+    <!-- Action Buttons -->
+    <div class="border border-gray-300 rounded-lg p-4 shadow-sm">
+      <h3 class="text-lg font-semibold mb-2">Action Buttons</h3>
+      <div class="flex flex-col gap-2">
+        <label for="action-date" class="text-sm text-gray-600">Choose a date</label>
+        <input
+          id="action-date"
+          type="date"
+          class="w-full rounded-md border px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500"
+        />
+        <label for="action-range" class="text-sm text-gray-600">Enter a date range</label>
+        <div class="flex gap-2">
+          <input
+            id="action-range-start"
+            type="date"
+            class="w-full rounded-md border px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500"
+          />
+          <span class="text-gray-500">-</span>
+          <input
+            id="action-range-end"
+            type="date"
+            class="w-full rounded-md border px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500"
+          />
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

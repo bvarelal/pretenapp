@@ -1,0 +1,119 @@
+<div class="mb-4 flex justify-between">
+  <div class="inline-block">
+    <h3 class="text-foreground font-semibold">Registro de Persona - Controles basicos</h3>
+  </div>
+</div>
+
+<div class="border-muted/20 bg-background flex min-w-full flex-col rounded-xl border p-2">
+  <form class="grid grid-cols-2 gap-4 m-4">
+    <!-- Nombre -->
+    <div>
+      <label for="nombre" class="block text-sm font-medium text-gray-600">Nombre</label>
+      <input type="text" id="nombre" placeholder="Ingrese su nombre"
+        class="w-full border border-gray-300 rounded-lg p-2 text-gray-700 focus:ring-2 focus:ring-blue-500 focus:border-blue-500">
+    </div>
+
+    <!-- Apellido -->
+    <div>
+      <label for="apellido" class="block text-sm font-medium text-gray-600">Apellido</label>
+      <input type="text" id="apellido" placeholder="Ingrese su apellido"
+        class="w-full border border-gray-300 rounded-lg p-2 text-gray-700 focus:ring-2 focus:ring-blue-500 focus:border-blue-500">
+    </div>
+
+    <!-- Email -->
+    <div>
+      <label for="email" class="block text-sm font-medium text-gray-600">Correo Electrónico</label>
+      <input type="email" id="email" placeholder="Ingrese su correo"
+        class="w-full border border-gray-300 rounded-lg p-2 text-gray-700 focus:ring-2 focus:ring-blue-500 focus:border-blue-500">
+    </div>
+
+    <!-- Fecha de Nacimiento -->
+    <div>
+      <label for="fechaNacimiento" class="block text-sm font-medium text-gray-600">Fecha de Nacimiento</label>
+      <input type="date" id="fechaNacimiento"
+        class="w-full border border-gray-300 rounded-lg p-2 text-gray-700 focus:ring-2 focus:ring-blue-500 focus:border-blue-500">
+    </div>
+
+    <!-- Tipo de Documento -->
+    <div>
+      <label for="tipoDocumento" class="block text-sm font-medium text-gray-600">Tipo de Documento</label>
+      <select id="tipoDocumento"
+        class="w-full border border-gray-300 rounded-lg p-2 text-gray-700 focus:ring-2 focus:ring-blue-500 focus:border-blue-500">
+        <option value="" disabled selected>Seleccione una opción</option>
+        <option value="CC">Cédula de Ciudadanía</option>
+        <option value="TI">Tarjeta de Identidad</option>
+        <option value="CE">Cédula de Extranjería</option>
+      </select>
+    </div>
+
+    <!-- Número de Documento -->
+    <div>
+      <label for="numeroDocumento" class="block text-sm font-medium text-gray-600">Número de Documento</label>
+      <input type="text" id="numeroDocumento" placeholder="Ingrese su número de documento"
+        class="w-full border border-gray-300 rounded-lg p-2 text-gray-700 focus:ring-2 focus:ring-blue-500 focus:border-blue-500">
+    </div>
+
+    <!-- Género -->
+    <div>
+      <label for="genero" class="block text-sm font-medium text-gray-600">Género</label>
+      <select id="genero"
+        class="w-full border border-gray-300 rounded-lg p-2 text-gray-700 focus:ring-2 focus:ring-blue-500 focus:border-blue-500">
+        <option value="" disabled selected>Seleccione su género</option>
+        <option value="M">Masculino</option>
+        <option value="F">Femenino</option>
+        <option value="O">Otro</option>
+      </select>
+    </div>
+
+    <!-- Estado Civil -->
+    <div>
+      <span class="block text-sm font-medium text-gray-600">Estado Civil</span>
+      <div class="flex gap-4 mt-1">
+        <label class="flex items-center space-x-2">
+          <input type="radio" name="estadoCivil" value="Soltero"
+            class="text-blue-500 focus:ring-2 focus:ring-blue-500">
+          <span>Soltero</span>
+        </label>
+        <label class="flex items-center space-x-2">
+          <input type="radio" name="estadoCivil" value="Casado"
+            class="text-blue-500 focus:ring-2 focus:ring-blue-500">
+          <span>Casado</span>
+        </label>
+      </div>
+    </div>
+
+    <!-- Aceptación de términos -->
+    <div>
+      <label class="flex items-center space-x-2">
+        <input type="checkbox" class="text-blue-500 focus:ring-2 focus:ring-blue-500">
+        <span class="text-sm text-gray-600">Acepto los términos y condiciones</span>
+      </label>
+    </div>
+
+    <!-- Recibir Notificaciones -->
+    <div>
+      <span class="block text-sm font-medium text-gray-600">¿Desea recibir notificaciones?</span>
+      <label class="relative inline-flex items-center mt-2 cursor-pointer">
+        <input type="checkbox" class="sr-only peer">
+        <div
+          class="w-11 h-6 bg-gray-300 peer-focus:ring-2 peer-focus:ring-blue-500 rounded-full peer dark:bg-gray-700 peer-checked:bg-blue-500 after:content-[''] after:absolute after:top-1 after:left-1 after:bg-white after:border after:border-gray-300 after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:translate-x-5">
+        </div>
+      </label>
+    </div>
+
+    <!-- Descripción -->
+    <div class="col-span-2">
+      <label for="descripcion" class="block text-sm font-medium text-gray-600">Descripción</label>
+      <textarea id="descripcion" placeholder="Escriba una descripción sobre usted..."
+        class="w-full border border-gray-300 rounded-lg p-2 text-gray-700 focus:ring-2 focus:ring-blue-500 focus:border-blue-500 h-24"></textarea>
+    </div>
+
+    <!-- Botón de Envío -->
+    <div class="col-span-2 flex justify-end mt-4">
+      <button type="submit"
+        class="px-4 py-2 bg-red-600 text-white font-semibold rounded-lg hover:bg-red-700 transition">
+        Registrar
+      </button>
+    </div>
+  </form>
+</div>

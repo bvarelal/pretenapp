@@ -1,0 +1,98 @@
+<div class="mb-4 flex justify-between">
+  <div class="inline-block">
+    <h3 class="text-foreground font-semibold">Checkbox, Radio & Switch</h3>
+  </div>
+</div>
+
+<div class="border-muted/20 bg-background flex min-w-full flex-col rounded-xl border p-2">
+  <div class="grid sm:grid-cols-1 md:grid-cols-2 gap-6 m-4">
+
+    <!-- Checkbox Section -->
+    <div class="border border-gray-300 rounded-lg p-4 shadow-sm">
+      <h3 class="text-lg font-semibold mb-2">Checkbox</h3>
+      <div class="flex flex-col gap-2">
+        <label class="flex items-center space-x-2">
+          <input type="checkbox" class="rounded border-gray-300 focus:ring-blue-500" />
+          <span>Check me!</span>
+        </label>
+        <label class="flex items-center space-x-2">
+          <input type="checkbox" class="rounded border-gray-300 focus:ring-blue-500" disabled />
+          <span class="text-gray-400">Disabled</span>
+        </label>
+        <label class="flex items-center space-x-2">
+          <input type="checkbox" class="rounded border-gray-300 focus:ring-blue-500" />
+          <span>Parent Task</span>
+        </label>
+        <div class="ml-5 flex flex-col space-y-2">
+          <label class="flex items-center space-x-2">
+            <input type="checkbox" class="rounded border-gray-300 focus:ring-blue-500" />
+            <span>Child task 1</span>
+          </label>
+          <label class="flex items-center space-x-2">
+            <input type="checkbox" class="rounded border-gray-300 focus:ring-blue-500" />
+            <span>Child task 2</span>
+          </label>
+          <label class="flex items-center space-x-2">
+            <input type="checkbox" class="rounded border-gray-300 focus:ring-blue-500" />
+            <span>Child task 3</span>
+          </label>
+        </div>
+      </div>
+    </div>
+
+    <!-- Radio Buttons Section -->
+    <div class="border border-gray-300 rounded-lg p-4 shadow-sm">
+      <h3 class="text-lg font-semibold mb-2">Radio Buttons</h3>
+      <div class="flex flex-col gap-2">
+        <label class="flex items-center space-x-2">
+          <input type="radio" name="options" class="border-gray-300 focus:ring-blue-500" />
+          <span>Option 1</span>
+        </label>
+        <label class="flex items-center space-x-2">
+          <input type="radio" name="options" class="border-gray-300 focus:ring-blue-500" />
+          <span>Option 2</span>
+        </label>
+      </div>
+    </div>
+
+    <!-- ngModel Section -->
+    <div class="border border-gray-300 rounded-lg p-4 shadow-sm">
+      <h3 class="text-lg font-semibold mb-2">ngModel Example</h3>
+      <label class="text-sm font-semibold">Pick your favorite season</label>
+      <div class="mt-2 flex flex-wrap gap-4">
+        <label class="flex items-center space-x-2">
+          <input type="radio" name="season" class="border-gray-300 focus:ring-blue-500" />
+          <span>Winter</span>
+        </label>
+        <label class="flex items-center space-x-2">
+          <input type="radio" name="season" class="border-gray-300 focus:ring-blue-500" />
+          <span>Spring</span>
+        </label>
+        <label class="flex items-center space-x-2">
+          <input type="radio" name="season" class="border-gray-300 focus:ring-blue-500" />
+          <span>Summer</span>
+        </label>
+        <label class="flex items-center space-x-2">
+          <input type="radio" name="season" class="border-gray-300 focus:ring-blue-500" />
+          <span>Autumn</span>
+        </label>
+      </div>
+      <div class="mt-2 p-2 bg-gray-100 text-gray-600 rounded-md">
+        <strong>Your favorite season is:</strong> <span id="selected-season">None</span>
+      </div>
+    </div>
+
+    <!-- Switch Section -->
+    <div class="border border-gray-300 rounded-lg p-4 shadow-sm">
+      <h3 class="text-lg font-semibold mb-2">Switch</h3>
+      <div class="flex items-center justify-between">
+        <span>Enable Notifications</span>
+        <label class="relative inline-flex items-center cursor-pointer">
+          <input type="checkbox" class="sr-only peer">
+          <div class="w-11 h-6 bg-gray-300 peer-focus:outline-none peer-focus:ring-2 peer-focus:ring-blue-500 rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-1 after:left-1 after:bg-white after:border after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-blue-600"></div>
+        </label>
+      </div>
+    </div>
+
+  </div>
+</div>
